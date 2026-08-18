@@ -1,8 +1,20 @@
-# slapshot
+<p align="center">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/slapshot-wordmark-on-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/slapshot-wordmark-on-light.svg">
+        <img alt="slapshot" src="assets/slapshot-wordmark-on-light.svg" width="500">
+    </picture>
+</p>
+
+&nbsp;
 
 <p align="center">
-    <img alt="Python Version" src="https://img.shields.io/badge/python-3.11%2B-blue">
-    <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
+    A synchronous and asynchronous client for the unofficial NHL API.
+</p>
+
+<p align="center">
+    <a href="https://www.python.org"><img alt="python" src="https://img.shields.io/badge/python-3.11+-blue.svg?style=flat-square"></a>
+    <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square"></a>
 </p>
 
 ## Purpose
