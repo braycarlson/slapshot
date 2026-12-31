@@ -1,0 +1,5 @@
+extend_select = ["TS022", "TS026"]
+
+[extend-per-file-ignores]
+"slapshot/enums.py" = ["TS025"]
+"slapshot/models.py" = ["TS025"]
